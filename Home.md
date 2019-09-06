@@ -1,0 +1,1 @@
+LaTeX Utilities is an extension for [Visual Studio Code](https://code.visualstudio.com/), aiming to extend the features provided by LaTeX Workshop. We focus less on the essentials, more on nice extras.
