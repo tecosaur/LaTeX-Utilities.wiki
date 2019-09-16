@@ -16,9 +16,9 @@ This is applied to all pasted text. This currently performs a few RegEx replacem
  - Typographic approximations (e.g. ... to `\ldots`)
 
 ## Tables
-When the text is split by newlines and tabs into 'cells', if the number of columns is consistant, and both the number of rows and columns are both greater than one: the clipboard content is treated as a table.
+When the text is split by newlines and tabs into 'cells', if the number of columns is consistent, and both the number of rows and columns are both greater than one: the clipboard content is treated as a table.
 
-Basiclly we apply text replacement to the 'cells' and then wrap everything up in `\begin{tabular} ... \end{tabular}`
+Basically we apply text replacement to the 'cells' and then wrap everything up in `\begin{tabular} ... \end{tabular}`
 with LaTeX-appropriate table formatting.
 
 This functionality is also triggered if you 'formatted-paste' the path to a `.csv` file.
@@ -46,12 +46,12 @@ Number of header rows to assume. Set to **`0`** to disable.
 
 ## Images
 
-VSCode only provides the text content of the clipboard, so for images we have to use platform specific shell scripts. We try this if the text content of the clipboard is empty.
+VSCode only provides the text content of the clipboard, so for images we have to use platform-specific shell scripts. We try this if the text content of the clipboard is empty.
 
 To determine where the image is saved to, we look for the first location listed in `\graphicspath{{folder1}}`. If we get a result, we save the image to that folder, otherwise we put it in the local folder.
 
 This functionality is also triggered if you 'formatted-paste' the path to a file where the extension is one of:
-`.png`, `.jpg`, `.jpeg`, `.eps`, or `.pdf`. In this case the file is not moved or copied.
+`.png`, `.jpg`, `.jpeg`, `.eps`, or `.pdf`. In this case, the file is not moved or copied.
 
 Once we know what the file name/path will be, a snippet is generated and inserted at the current cursor position.
 This is controlled by one setting.
