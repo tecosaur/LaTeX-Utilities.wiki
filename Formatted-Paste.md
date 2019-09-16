@@ -54,7 +54,7 @@ This functionality is also triggered if you 'formatted-paste' the path to a file
 `.png`, `.jpg`, `.jpeg`, `.eps`, or `.pdf`. In this case the file is not moved or copied.
 
 Once we know what the file name/path will be, a snippet is generated and inserted at the current cursor position.
-This is controled by one setting.
+This is controlled by one setting.
 
 #### latex-utilities.formattedPaste.image.template
 Template for the line(s) to be inseted for the new image.
