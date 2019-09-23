@@ -48,7 +48,7 @@ Number of header rows to assume. Set to **`0`** to disable.
 
 VSCode only provides the text content of the clipboard, so for images we have to use platform-specific shell scripts. We try this if the text content of the clipboard is empty.
 
-To determine where the image is saved to, we look in the preamble for the first location listed by `\graphicspath{{folder1}}`. If we get a result, we save the image to that folder, otherwise we put it in the local folder.
+To determine where the image is saved to, we look in the preamble for the first location listed by `\graphicspath{{folder1/}}`. If we get a result, we save the image to that folder, otherwise we put it in the local folder.
 
 This functionality is also triggered if you 'formatted-paste' the path to a file where the extension is one of:
 `.png`, `.jpg`, `.jpeg`, `.eps`, or `.pdf`. In this case, the file is not moved or copied.
