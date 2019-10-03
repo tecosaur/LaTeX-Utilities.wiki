@@ -26,3 +26,59 @@ interface ISnippet {
     noPlaceholders?: boolean // unless set, this is worked out from the presence of $$ in the body
 }
 ```
+
+### The Defaults
+Because regex isn't easy to read, this is what you can expect with the default snippets.
+
+| Trigger | Replacement |
+|---|---|
+| `a1` | `a_1` |
+| `a_11` | `a_{11}` |
+| `a ^` | `a^` |
+| `a^11` | `a^{11}` |
+| `a+` | `a +` |
+| `a +b` | `a + b` |
+| `...` | `\dots` |
+| `=>` | `\implies |
+| `=<` | `\impliedby` |
+| `//` | `\frac{}{}` |
+| `.../` | `\frac{...}{}` |
+| `iff` | `\iff` |
+| `inn` | `\in` |
+| `notin` | `\not\in` |
+| `!=` | `\neq` |
+| `==` | `&=` |
+| `~=` | `\approx` |
+| `~~` | `\sim` |
+| `>=` | `\geq` |
+| `<=` | `\leq` |
+| `>>` | `\gg` |
+| `<<` | `\ll` |
+| `xx` | `\times` |
+| `**` | `\cdot` |
+| `to` | `\to` |
+| `->` | `\to` |
+| `\|->` | `\mapsto` |
+| `!>` | `\mapsto` |
+| `sin` | `\sin` |
+| `v,.` | `\vec{v}` |
+| `abar` | `\overline{a}` |
+| `ahat` | `\hat{a}` |
+| `...\)a` | `...\) a` |
+| `\\\` | `\setminus` |
+| `pmat` | pmatrix |
+| `part` | `\frac{\partial }{\partial }` |
+| `sq` | `\sqrt{}` |
+| `sr` | `^2` |
+| `cb` | `^3` |
+| `EE` | `\exists` |
+| `AA` | `\forall` |
+| `aii` | `a_i` |
+| `aip1` | `a_{i+1}` |
+| `set` | `\{ \}` |
+| `\|\|` | `\mid` |
+| `<>` | `\diamond` |
+| `case` | cases env. |
+| `st` | `\text{s.t.}` |
+| `+-` | `\pm` |
+| `-+` | `\mp` |
