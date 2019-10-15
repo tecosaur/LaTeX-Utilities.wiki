@@ -13,6 +13,8 @@ This extension comes with a default set of snippets [liveSnippets.json](resource
 
 You can customize the live snippets with the command "Edit Live Snippets File". Do note that this makes a copy of liveSnippets.json in your user config folder; this means that any changes to the default snippets file will no longer be propagated. To undo this simply delete that file.
 
+**Important: if you run the "Edit Live Snippets File" command you need to delete the opened file to continue receiving updates to the default live snippets**
+
 ### Schema
 
 ```ts
@@ -64,8 +66,11 @@ Because regex isn't easy to read, this is what you can expect with the default s
 | `v,.` | `\vec{v}` |
 | `abar` | `\overline{a}` |
 | `ahat` | `\hat{a}` |
+| `a~ ` | `\tilde{a}` |
+| `a. ` | `\dot{a}` |
+| `a.. ` | `\ddot{a}` |
 | `...\)a` | `...\) a` |
-| `\\\` | `\setminus` |
+| `\\\` | `\setminus` || `a. ` | `\dot{a}` |
 | `pmat` | pmatrix |
 | `part` | `\frac{\partial }{\partial }` |
 | `sq` | `\sqrt{}` |
