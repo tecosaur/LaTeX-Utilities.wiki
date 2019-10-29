@@ -87,3 +87,4 @@ Because regex isn't easy to read, this is what you can expect with the default s
 | `st` | `\text{s.t.}` |
 | `+-` | `\pm` |
 | `-+` | `\mp` |
+| `nCr` | `\binom{n}{r}` |
