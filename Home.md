@@ -2,4 +2,4 @@ LaTeX Utilities is an extension for [Visual Studio Code](https://code.visualstud
 
 See the TOC on the side for a list of the pages available.
 
-If you think there's something missing, feel free to edit it. I'd appriciate it if you tried to be in keeping with the rest of the wiki though.
+Feel free to make edits to improve the content of this. I'd appreciate it if you tried to be in keeping with the rest of the wiki though.
