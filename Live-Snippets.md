@@ -7,7 +7,7 @@ Live Snippets are much like normal snippets, however, they can do a few more thi
 
 ### Usage
 
-This extension comes with a default set of snippets [liveSnippets.json](resources/liveSnippets.json), however they are disabled by default. To enable Live Snippets set `latex-utilities.liveReformat.enabled` to `true`.
+This extension comes with a default set of snippets [liveSnippets.json](https://github.com/tecosaur/LaTeX-Utilities/blob/master/resources/liveSnippets.json), however they are disabled by default. To enable Live Snippets set `latex-utilities.liveReformat.enabled` to `true`.
 
 ### Customisation
 
