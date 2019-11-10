@@ -15,6 +15,8 @@ You can customize the live snippets with the command "Edit Live Snippets File". 
 
 **Important: if you run the "Edit Live Snippets File" command you need to delete the opened file to continue receiving updates to the default live snippets**
 
+For those writing your own snippets, if you want to avoid the snippet triggering on commands then you may find having `"prefix": "(^|[^\\\\])\\b...` and then `"body": "$1...` to be handy.
+
 ### Schema
 
 ```ts
