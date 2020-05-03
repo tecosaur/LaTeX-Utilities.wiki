@@ -82,7 +82,7 @@ For the demo in the readme, the following setting is used:
     "\t\\centering",
     "\t\\includegraphics[$1]{${imageFilePath}}",
     "\t\\caption{${imageFileNameWithoutExt/[-]/ /}}",
-    "\t\\label{fig:${imageFileNameWithoutExt}",
+    "\t\\label{fig:${imageFileNameWithoutExt}}",
     "\\end{figure}",
     ""
 ]
