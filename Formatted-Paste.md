@@ -71,7 +71,7 @@ There are also a few templates you can use, seen below.
 |---|---|
 | `${imageFilePath}` | Path to image, relative to current document |
 | `${imageFilePathWithoutExt}` | As above, with file extension removed |
-| `${imageFileName}` | JThe basename of the file |
+| `${imageFileName}` | The basename of the file |
 | `${imageFileNameWithoutExt}` | Basename without the extension |
 
 ##### Example
