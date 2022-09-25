@@ -43,7 +43,7 @@ Because regex isn't easy to read, this is what you can expect with the default s
 | `a+` | `a +` |
 | `a +b` | `a + b` |
 | `...` | `\dots` |
-| `=>` | `\implies |
+| `=>` | `\implies` |
 | `=<` | `\impliedby` |
 | `//` | `\frac{}{}` |
 | `.../` | `\frac{...}{}` |
