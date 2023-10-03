@@ -9,6 +9,8 @@ Live Snippets are much like normal snippets, however, they can do a few more thi
 
 This extension comes with a default set of snippets [liveSnippets.json](https://github.com/tecosaur/LaTeX-Utilities/blob/master/resources/liveSnippets.json), however they are disabled by default. To enable Live Snippets set `latex-utilities.liveReformat.enabled` to `true`.
 
+**Due to difficulties in parsing inline math formula`$$`, math-related live snippets are only supported in `\(\)`-style inline formulas and display style formulas (`\[\]`, `\begin{equation}`)**
+
 ### Customisation
 
 You can customize the live snippets with the command "Edit Live Snippets File". Do note that this makes a copy of liveSnippets.json in your user config folder; this means that any changes to the default snippets file will no longer be propagated. To undo this simply delete that file.
